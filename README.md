@@ -16,7 +16,7 @@ Welcome to the Sea OKI Collection website repository! This is an Astro-based sta
 ## Quick Start (Local Development)
 
 ### Prerequisites
-- Node.js 18+ installed
+- Node.js 24 installed (see `.nvmrc`)
 - npm or pnpm package manager
 
 ### Installation
