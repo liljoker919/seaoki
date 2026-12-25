@@ -1,0 +1,20 @@
+# Adding the needs-chris label comments on the issue and mentions the owner.
+name: needs-chris alert
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  issues: write
+
+jobs:
+  alert:
+    if: github.event.label.name == 'needs-chris'
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh issue comment "$NUMBER" --repo "$REPO" --body "@liljoker919 there is a question waiting on this issue."
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}

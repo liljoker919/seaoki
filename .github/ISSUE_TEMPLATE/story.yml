@@ -1,0 +1,51 @@
+name: Story
+description: A feature or change
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where it shows up (URLs and files)
+    validations:
+      required: false
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when (numbered, testable)
+    validations:
+      required: true
+  - type: textarea
+    id: keep
+    attributes:
+      label: Don't change
+    validations:
+      required: false
+  - type: textarea
+    id: test
+    attributes:
+      label: Test plan
+    validations:
+      required: false
+  - type: textarea
+    id: size
+    attributes:
+      label: Size and risk
+    validations:
+      required: false
+  - type: textarea
+    id: blocked
+    attributes:
+      label: Blocked by
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for Claude
+    validations:
+      required: false
