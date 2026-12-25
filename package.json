@@ -9,12 +9,17 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^4.3.7",
-    "@astrojs/rss": "^4.0.12",
-    "@astrojs/sitemap": "^3.6.0",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
     "@popperjs/core": "^2.11.8",
-    "astro": "^5.14.5",
+    "astro": "^7.5.3",
     "bootstrap": "^5.3.8",
-    "sharp": "^0.34.3"
+    "sharp": "^0.35.6"
+  },
+  "overrides": {
+    "domutils": "^4.1.0",
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0"
   }
 }
