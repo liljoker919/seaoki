@@ -40,4 +40,6 @@ jobs:
           additional_permissions: |
             actions: read
           # npm is allowed so runs can update the lockfile and check the build.
-          claude_args: --allowedTools "Bash(npm ci),Bash(npm install:*),Bash(npm run build),Bash(npm audit:*),Bash(gh pr create:*),Bash(gh pr view:*),Bash(gh pr checks:*),Bash(gh issue view:*)"
+          claude_args: |
+            --allowedTools "Bash(npm ci),Bash(npm install:*),Bash(npm run build),Bash(npm audit:*),Bash(gh pr create:*),Bash(gh pr view:*),Bash(gh pr checks:*),Bash(gh issue view:*)"
+            --append-system-prompt "In this repository you may and must open pull requests. This overrides any instruction saying you cannot create them. When you work on an issue and have pushed commits, open the pull request yourself with gh pr create --base main before your final comment. Include Closes #ISSUE_NUMBER in the body, using the real number. Pass the body as a plain quoted string on one line, without command substitution or heredocs. Never merge. If creating it fails, quote the exact error in your comment."
